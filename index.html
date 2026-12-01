@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ALL PACK — مواد تغليف الحلويات</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f5f3ee;--card:#fff;--ink:#2b2118;--mute:#6f655b;--acc:#73472A;--acc-ink:#fff;--g:#ADC702;--line:#e2dccf;--ok:#2e7d32;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171410;--card:#221d17;--ink:#f1ebe3;--mute:#b0a597;--acc:#ADC702;--acc-ink:#1d2400;--line:#3a3128;--ok:#9ccc65}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{color-scheme:light dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.5}
+header{max-width:760px;margin:auto;padding:16px 14px 6px}
+.hd{display:flex;align-items:center;gap:12px}
+.hd img{width:56px;height:auto}
+h1{margin:0;font-size:1.5rem;font-weight:800;letter-spacing:1px;color:var(--acc)}
+.sub{margin:0;color:var(--mute);font-size:.85rem}
+.tools{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);max-width:760px;margin:auto;padding:8px 14px 8px}
+input,select{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer;white-space:nowrap}
+.chips button[aria-pressed="true"]{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.note{max-width:760px;margin:auto;padding:0 14px;color:var(--mute);font-size:.8rem}
+main{max-width:760px;margin:auto;padding:8px 14px 130px}
+.row{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:8px}
+.row.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.ic{flex:none;width:44px;height:44px;border-radius:10px;background:var(--bg);display:grid;place-items:center;font-size:1.5rem}
+.mid{flex:1;min-width:0}
+.nm{font-weight:600;font-size:.92rem;line-height:1.3}
+.pr{font-size:.82rem;color:var(--mute)}
+.pr b,.pr2 b,.sum span+span,.tot span+span{unicode-bidi:isolate;direction:ltr;white-space:nowrap}
+.pr b{color:var(--acc);font-size:.95rem}
+.pr2{font-size:.78rem;color:var(--mute)}
+.pr2 b{color:var(--ok)}
+.qty{flex:none;display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.qty button{width:34px;height:40px;border:0;background:none;color:var(--ink);font-size:1.2rem;cursor:pointer}
+.qty input{width:52px;border:0;border-radius:0;text-align:center;padding:8px 2px;background:var(--bg);font-weight:600}
+.none{text-align:center;color:var(--mute);padding:24px}
+.bar{position:fixed;inset:auto 0 0 0;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);display:none;z-index:6}
+.bar.on{display:block}
+.bar button,.send{width:100%;max-width:760px;margin:auto;display:block;border:0;border-radius:12px;background:var(--acc);color:var(--acc-ink);font:inherit;font-weight:800;font-size:1.02rem;padding:13px;cursor:pointer}
+.send:disabled{opacity:.6}
+dialog{border:0;border-radius:16px;padding:0;width:min(520px,94vw);background:var(--card);color:var(--ink);max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.sheet{padding:18px}
+.sheet h2{margin:0 0 10px}
+.sum{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:12px;font-size:.88rem;max-height:34vh;overflow-y:auto}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:2px 0}
+.tot{font-weight:800;border-top:1px dashed var(--line);margin-top:6px;padding-top:6px}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.err{color:#c62828;font-size:.9rem;min-height:1.2em}
+.close{background:none;border:0;color:var(--mute);font:inherit;margin-top:8px;cursor:pointer;width:100%;padding:8px}
+.hint{color:var(--mute);font-size:.85rem;margin-top:8px}
+#seller{max-width:520px;margin:auto;padding:16px 14px}
+#seller a{display:block;text-align:center;margin-top:12px;color:var(--acc);font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <div class="hd"><img src="data:image/png;base64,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" alt="ALL PACK"><div><h1>ALL PACK</h1><p class="sub">مواد تغليف الحلويات · Emballages pour pâtisserie</p></div></div>
+</header>
+<div class="tools">
+  <input id="q" type="search" placeholder="بحث عن منتج / Rechercher un produit" aria-label="بحث / Recherche">
+  <div class="chips" id="chips"></div>
+</div>
+<p class="note">الأثمان بالدينار للوحدة. سعر الجملة يُطبَّق تلقائيا من 500 وحدة فما فوق.<br>Prix en DA par unité. Le prix de gros s’applique automatiquement à partir de 500 unités.</p>
+<main><div id="list"></div><div class="none" id="none" hidden>لا توجد نتائج / Aucun résultat</div></main>
+
+<div class="bar" id="bar"><button id="open"></button></div>
+
+<section id="seller" hidden>
+  <div class="sheet">
+    <h2>لوحة البائع / Espace vendeur</h2>
+    <label for="sp">هاتف الزبون / Téléphone du client</label>
+    <input id="sp" type="tel" inputmode="tel" placeholder="06 / 05 / 07 ...">
+    <div class="err" id="serr" role="alert"></div>
+    <button class="send" id="sgo">فتح محادثة التأكيد / Ouvrir le chat de confirmation</button>
+    <a href="https://claude.ai/artifact/2snk64x3u4yk3wgt62a1GB">تحرير فاتورة / Générer une facture ←</a>
+  </div>
+</section>
+
+<dialog id="dlg">
+  <div class="sheet">
+    <h2>تأكيد الطلب / Confirmation</h2>
+    <div class="sum" id="sum"></div>
+    <label for="nm">الاسم واللقب / Nom et prénom</label>
+    <input id="nm" autocomplete="name">
+    <label for="wl">الولاية / Wilaya</label>
+    <select id="wl"><option value="">اختر الولاية / Choisir la wilaya</option></select>
+    <label for="ph">رقم الهاتف / Téléphone</label>
+    <input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="05 / 06 / 07 ...">
+    <div class="err" id="err" role="alert"></div>
+    <button class="send" id="send">إرسال الطلب عبر واتساب / Envoyer par WhatsApp</button>
+    <button class="close" id="close">رجوع / Retour</button>
+    <p class="hint">سنتصل بك لتأكيد الطلب وتحديد سعر التوصيل.<br>Nous vous contacterons pour confirmer la commande et le prix de livraison.</p>
+  </div>
+</dialog>
+
+<script>
+var WHATSAPP = "213668805802";
+var SUPER_MIN = 500;
+var $ = function(i){return document.getElementById(i)};
+var LRI = "\u2066", PDI = "\u2069";
+var fmt = function(n){return LRI+n.toLocaleString("fr-FR",{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})+" DA"+PDI};
+var fmtP = function(n){return LRI+n.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+" DA"+PDI};
+var num = function(n){return LRI+n.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+PDI};
+var r2 = function(x){return Math.round(x*100)/100};
+
+var CAT = {b:["📦","علب غذائية","Boîtes alimentaires"],v:["🍮","فيرينات وحلويات","Verrines & desserts"],g:["🥤","كؤوس","Gobelets"],c:["🥄","قصبات وأدوات","Pailles & couverts"],s:["🧻","مناديل","Serviettes"]};
+var U = {pcs:["pièce","قطعة",50],pqt:["paquet","حزمة",1],kit:["kit","طقم",1]};
+// [فئة, الاسم, الوحدة, سعر Gros, سعر Super gros]
+var DATA = [["b","Boîte B01 S","pcs",17.5,16],["b","Boîte B01 M","pcs",18.5,17],["b","Boîte B01 L","pcs",26,24],["b","Boîte B02 S","pcs",15,14],["b","Boîte B02 M","pcs",16,15],["b","Boîte B02 L","pcs",21,19],["b","Boîte B03 S","pcs",12.5,11],["b","Boîte B03 M","pcs",13.5,12],["b","Boîte B03 L","pcs",16.5,15],["b","Boîte B04 – 1 compartiment","pcs",31,29],["b","Boîte B04 – 2 compartiments","pcs",31,29],["b","Boîte B04 – 3 compartiments","pcs",31,29],["b","Boîte B05 – 2 compartiments","pcs",28,27],["b","Boîte B05 – 3 compartiments","pcs",28,27],["b","Boîte B05 S","pcs",26,24.5],["b","Boîte B05 M","pcs",27,25.5],["b","Boîte B05 L","pcs",28.5,27],["b","Boîte B07 – 250 ML","pcs",10,9],["b","Boîte B07 – 370 ML","pcs",11,10],["b","Boîte B07 – 550 ML","pcs",18,17],["b","Boîte B07 – 700 ML (1)","pcs",29,27.5],["b","Boîte B07 – 700 ML (2)","pcs",29,27.5],["b","Boîte B07 – 900 ML (1)","pcs",30,28.5],["b","Boîte B07 – 900 ML (2)","pcs",30,28.5],["b","Boîte B07 – 900 ML (3)","pcs",30,28.5],["b","Boîte B08 – 250 ML","pcs",9,8],["b","Boîte B08 – 370 ML","pcs",11,10],["b","Boîte B08 – 500 ML","pcs",14.5,13],["b","Boîte B08 – 750 ML","pcs",18.5,17],["b","Boîte B08 – 1000 ML","pcs",22.5,21],["b","Boîte B09","pcs",17,17],["b","Boîte B09 P","pcs",20,19],["b","Boîte B10","pcs",17,17],["b","Boîte B10 P","pcs",20,19],["b","Boîte B11","pcs",22,21],["b","Boîte B11 P","pcs",28,27],["b","Boîte B12","pcs",33,32],["b","Boîte B12 P","pcs",38,37],["b","Boîte B13","pcs",53,52],["b","Boîte B13 P","pcs",58,57],["b","Boîte B14 – Coque sandwich (Clamshell)","pcs",16,15],["b","Boîte B15 – Sandwich box","pcs",10,9],["b","Boîte B16 – 90 ML","pcs",7,6.5],["b","Boîte B16 – 130 ML","pcs",8,7.5],["b","Boîte B16 – 210 ML","pcs",9,8.5],["b","Boîte B17 – 180 ML","pcs",11,10],["b","Boîte B17 – 275 ML","pcs",12,11],["b","Boîte B17 – 350 ML","pcs",13,12],["b","Boîte B18 – 620 ML (1)","pcs",19,18],["b","Boîte B18 – 620 ML (2)","pcs",21,20],["b","Boîte B18 – 810 ML (1)","pcs",22,20.5],["b","Boîte B18 – 810 ML (2)","pcs",24,22.5],["b","Boîte B18 – 1000 ML (1)","pcs",23,22.5],["b","Boîte B18 – 1000 ML (2)","pcs",25,24.5],["b","Boîte B19 – 800 ML","pcs",26,24.5],["b","Boîte B19 – 1050 ML","pcs",27,25.5],["b","Boîte B19 – 1820 ML","pcs",29,27.5],["b","Boîte B20 – 150 ML","pcs",6.5,6.4],["b","Boîte B20 – 250 ML","pcs",7.5,7.4],["b","Boîte B20 – 375 ML","pcs",8.5,8.4],["b","Boîte B20 – 500 ML","pcs",10,9.5],["b","Boîte B20 – 700 ML","pcs",11,10.5],["b","Boîte B20 – 700 ML (bis)","pcs",13,12.5],["b","Boîte B20 – 1000 ML","pcs",15,14.5],["b","Boîte B20 – 1500 ML","pcs",21,21],["b","Boîte B21 – 1000 ML","pcs",10.5,10],["v","Verrine carrée avec couvercle","pcs",21.66,21.11],["v","Verrine carrée sans couvercle","pcs",17.5,16.5],["v","Verrine inclinée","pcs",17.5,16.5],["v","Verrine salade de fruits","pcs",16.66,15.83],["v","Gobelet mousse au chocolat avec couvercle","pcs",10.5,10],["v","Gobelet tiramisu","pcs",12.25,11.66],["v","Gobelet jus pressé + couvercle plat (sans impression)","pcs",13,12],["g","Gobelet cristal 240 cc","pqt",140,130],["g","Gobelet 240 cc couleur","pqt",100,90],["g","Gobelet 240 cc couleur PS","pqt",140,130],["g","Gobelet 170 cc ONYX","pqt",140,130],["g","Gobelet 169 cc","pqt",160,150],["g","Gobelet 122 cc","pqt",140,135],["g","Gobelet à thé (injection)","pqt",110,105],["g","Gobelet couleur 240 cc – paquet de 40 (bleu, rouge, blanc)","pqt",100,95],["c","Paille individuelle","pqt",160,155],["c","Paille individuelle 7 mm (bleu + rouge + jaune)","pqt",80,75],["c","Pot à sauce","pqt",200,180],["c","Cuillère cristal (forme S)","pqt",65,62],["c","Couvert 4/1 – 18 cm","kit",19,16.5],["c","Cuillère blanche 18 cm – paquet de 40","pqt",80,null],["c","Fourchette blanche 18 cm – paquet de 40","pqt",75,null],["s","Serviette de table 33 x 3 plis couleur + bleu – paquet de 20","pqt",125,120],["s","Serviette de table 33 x 3 plis couleur – paquet de 20","pqt",125,120],["s","Serviette de table 22 cm x 3 plis","pqt",75,70],["s","Serviette noire – paquet de 20","pqt",130,120],["s","Serviette couleur – paquet de 20","pqt",115,105]];
+var P = DATA.map(function(a,i){return {id:i,c:a[0],n:a[1],u:a[2],g:a[3],s:a[4]}});
+var qty = {};
+function price(p,q){return (p.s!=null&&q>=SUPER_MIN)?p.s:p.g}
+
+$("list").innerHTML = P.map(function(p){
+  var c=CAT[p.c], u=U[p.u];
+  return '<div class="row" data-id="'+p.id+'" data-c="'+p.c+'" data-n="'+p.n.toLowerCase()+'">'+
+    '<div class="ic">'+c[0]+'</div><div class="mid"><div class="nm">'+p.n+'</div>'+
+    '<div class="pr"><b id="p'+p.id+'">'+fmtP(p.g)+'</b> / '+u[0]+' · '+u[1]+'</div>'+
+    (p.s!=null&&p.s<p.g?'<div class="pr2">من '+SUPER_MIN+' / dès '+SUPER_MIN+' : <b>'+fmtP(p.s)+'</b></div>':'')+'</div>'+
+    '<div class="qty"><button data-a="-1" aria-label="نقصان / Moins">−</button>'+
+    '<input inputmode="numeric" id="q'+p.id+'" value="0" aria-label="الكمية / Quantité">'+
+    '<button data-a="1" aria-label="زيادة / Plus">+</button></div></div>';
+}).join("");
+
+function total(){
+  var n=0,s=0;
+  P.forEach(function(p){var q=qty[p.id]||0; if(q){n++; s+=q*price(p,q)}});
+  return {n:n,s:r2(s)};
+}
+function refresh(){
+  var t=total();
+  $("bar").className="bar"+(t.n?" on":"");
+  $("open").textContent="أطلب الآن / Commander ("+t.n+") — "+fmt(t.s);
+}
+function setQ(id,q,write){
+  var p=P[id]; qty[id]=q;
+  if(write) $("q"+id).value=q;
+  $("p"+id).textContent=fmtP(price(p,q));
+  $("list").children[id].classList.toggle("on",q>0);
+  refresh();
+}
+$("list").addEventListener("click",function(e){
+  var b=e.target.closest("button"); if(!b) return;
+  var id=+b.closest(".row").dataset.id, st=U[P[id].u][2];
+  setQ(id,Math.max(0,(qty[id]||0)+(+b.dataset.a)*st),true);
+});
+$("list").addEventListener("input",function(e){
+  if(e.target.tagName!=="INPUT") return;
+  var id=+e.target.closest(".row").dataset.id;
+  setQ(id,parseInt(e.target.value.replace(/\D/g,""),10)||0,false);
+});
+$("list").addEventListener("change",function(e){
+  if(e.target.tagName==="INPUT") e.target.value=qty[+e.target.closest(".row").dataset.id]||0;
+});
+
+var cat="all";
+function filter(){
+  var s=$("q").value.trim().toLowerCase(), shown=0;
+  Array.prototype.forEach.call($("list").children,function(r){
+    var ok=(cat==="all"||r.dataset.c===cat)&&(!s||r.dataset.n.indexOf(s)>-1);
+    r.hidden=!ok; if(ok) shown++;
+  });
+  $("none").hidden=shown>0;
+}
+var chips='<button data-c="all" aria-pressed="true">الكل / Tout</button>';
+Object.keys(CAT).forEach(function(k){chips+='<button data-c="'+k+'" aria-pressed="false">'+CAT[k][0]+' '+CAT[k][1]+' / '+CAT[k][2]+'</button>'});
+$("chips").innerHTML=chips;
+$("chips").addEventListener("click",function(e){
+  var b=e.target.closest("button"); if(!b) return;
+  cat=b.dataset.c;
+  Array.prototype.forEach.call($("chips").children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+  filter();
+});
+$("q").addEventListener("input",filter);
+
+var WILAYAS=["أدرار","الشلف","الأغواط","أم البواقي","باتنة","بجاية","بسكرة","بشار","البليدة","البويرة","تمنراست","تبسة","تلمسان","تيارت","تيزي وزو","الجزائر","الجلفة","جيجل","سطيف","سعيدة","سكيكدة","سيدي بلعباس","عنابة","قالمة","قسنطينة","المدية","مستغانم","المسيلة","معسكر","ورقلة","وهران","البيض","إليزي","برج بوعريريج","بومرداس","الطارف","تندوف","تيسمسيلت","الوادي","خنشلة","سوق أهراس","تيبازة","ميلة","عين الدفلى","النعامة","عين تموشنت","غرداية","غليزان","تيميمون","برج باجي مختار","أولاد جلال","بني عباس","عين صالح","عين قزام","تقرت","جانت","المغير","المنيعة"];
+$("wl").innerHTML+=WILAYAS.map(function(w,i){return '<option value="'+w+'">'+(i+1)+' - '+w+'</option>'}).join("");
+
+$("open").onclick=function(){
+  var t=total(), rows="";
+  P.forEach(function(p){
+    var q=qty[p.id]||0; if(!q) return;
+    var pr=price(p,q);
+    rows+='<div><span>'+p.n+' × '+q+'</span><span>'+fmt(r2(q*pr))+'</span></div>';
+  });
+  $("sum").innerHTML=rows+'<div class="tot"><span>المجموع (بدون التوصيل) / Total (hors livraison)</span><span>'+fmt(t.s)+'</span></div>';
+  $("err").textContent=""; $("send").disabled=false; $("dlg").showModal();
+};
+$("close").onclick=function(){$("dlg").close()};
+$("send").onclick=function(){
+  var nm=$("nm").value.trim(), wl=$("wl").value, ph=$("ph").value.replace(/[\s.-]/g,"");
+  if(nm.length<3){$("err").textContent="اكتب الاسم واللقب. / Saisissez nom et prénom.";return}
+  if(!wl){$("err").textContent="اختر الولاية. / Choisissez la wilaya.";return}
+  if(!/^0[567]\d{8}$/.test(ph)){$("err").textContent="رقم الهاتف غير صحيح (10 أرقام تبدأ بـ 05 أو 06 أو 07). / Numéro invalide (10 chiffres commençant par 05, 06 ou 07).";return}
+  var t=total(), msg="طلب جديد / Nouvelle commande\n\n";
+  P.forEach(function(p){
+    var q=qty[p.id]||0; if(!q) return;
+    var pr=price(p,q);
+    msg+="- "+p.n+" × "+q+" @ "+num(pr)+" = "+fmt(r2(q*pr))+"\n";
+  });
+  msg+="\nالمجموع / Total: "+fmt(t.s)+" (hors livraison)\n\nالاسم واللقب / Nom : "+nm+"\nالولاية / Wilaya: "+wl+"\nالهاتف / Téléphone: "+ph;
+  var e=$("err"); e.style.color="var(--ok)";
+  e.textContent="تم استلام طلبك. ستصلك رسالة على هذا الرقم، يرجى الرد بـ «نعم» لتأكيده. / Commande reçue. Vous recevrez un message sur ce numéro, merci de répondre « oui » pour confirmer.";
+  $("send").disabled=true;
+  var u="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg);
+  setTimeout(function(){window.location.href=u},2500);
+};
+
+// لوحة البائع: أضف #vendeur في آخر الرابط
+function route(){
+  var v=location.hash==="#vendeur";
+  $("seller").hidden=!v;
+  ["list","none"].forEach(function(i){$(i).hidden=v||(i==="none")});
+  document.querySelector("header").hidden=v; document.querySelector(".tools").hidden=v; document.querySelector(".note").hidden=v;
+  if(v){$("bar").className="bar"}else{refresh();filter()}
+}
+$("sgo").onclick=function(){
+  var ph=$("sp").value.replace(/[\s.-]/g,"");
+  if(!/^0[567]\d{8}$/.test(ph)){$("serr").textContent="رقم غير صحيح / Numéro invalide";return}
+  var ar="يرجى تأكيد الطلب", fr="Nous avons bien reçu votre commande, merci de confirmer.";
+  window.location.href="https://wa.me/213"+ph.slice(1)+"?text="+encodeURIComponent(ar+"\n\n"+fr);
+};
+window.addEventListener("hashchange",route);
+route();
+</script>
+</body>
+</html>
